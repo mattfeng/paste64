@@ -1,0 +1,36 @@
+{
+  "generated_by": "codex-claude-devcontainer-configurator",
+  "version": 7,
+  "template_fingerprint": "aaa033789ec23b43eed22aabf0a695e4d8c8b3b4a15a70d05c3adb1fb8a6fb59",
+  "config": {
+    "version": 7,
+    "configs": {
+      "macos": {
+        "version": 7,
+        "host_os": "macos",
+        "host_ports": [],
+        "masked_paths": [
+          ".jj",
+          ".git"
+        ],
+        "masked_scan_paths": [],
+        "read_only_paths": [
+          ".devcontainer"
+        ],
+        "read_only_scan_paths": [],
+        "reference_paths": [],
+        "gpu": {
+          "mode": "none",
+          "device": ""
+        }
+      }
+    }
+  },
+  "managed_files": {
+    "../devcontainer_start.sh": "6a4ba9e7b4cf6fc2d34c3f477f7fdae6d0967fba9b2c13dfac5f00040432b4b9",
+    "macos/Dockerfile": "eadfa60a48ec0dd46b54e9b40113180fae369b6dc3c6c055033f41243271a28f",
+    "macos/devcontainer.json": "9c5729505cb1f77064026aab92ec4dbf14d5b66d1d9a2016baac49bd5ad9373b",
+    "macos/init-firewall.sh": "aaca9052282c82da01835335d802168b7feb7b174b49f2c38d2e69561b5e9169",
+    "macos/.empty-mask": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
