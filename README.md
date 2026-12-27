@@ -104,24 +104,6 @@ delay. A terminal may impose its own paste size or safety limits. This tool
 inserts text; the receiving program must interpret Base64 itself if it needs
 to reconstruct an image.
 
-## Oh My Pi extension
-
-`.omp/extensions/paste64.ts` automatically turns PNG, JPEG, GIF, and WebP
-Base64 data URLs into image attachments when you submit a prompt. Surrounding
-text and existing image attachments are preserved; multiple data URLs become
-multiple images. Select **Data URL** in Paste64's settings, not raw Base64.
-
-Oh My Pi discovers the extension when started in this project. To use it in
-other projects, install it globally and restart Oh My Pi:
-
-```bash
-mkdir -p ~/.omp/agent/extensions
-cp .omp/extensions/paste64.ts ~/.omp/agent/extensions/paste64.ts
-```
-
-Alternatively, load it for one session with
-`omp --extension /path/to/Paste64/.omp/extensions/paste64.ts`.
-
 ## Build and test
 
 ```bash
